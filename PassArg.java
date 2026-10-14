@@ -13,5 +13,9 @@ public class PassArg {
         System.out.println("Now I am back in main.");
     }
 
-    /***/
+    /**The displayValue method displays the value
+     *of its integer parameter*/
+    public static void displayValue(int num){
+        System.out.println("The value is " + num);
+    }
 }
