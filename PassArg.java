@@ -1,4 +1,14 @@
 package Methods;
 
 public class PassArg {
+    public static void main(String[] args){
+        int x = 10;
+
+        System.out.println("I am passing values to displayValue.");
+        displayValue(5); //pass 5
+        displayValue(x); //pass 10
+        displayValue(x * 4); //pass 40
+        displayValue(Integer.parseInt("700")); //pass 700
+
+    }
 }
