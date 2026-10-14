@@ -7,4 +7,12 @@ public class DeepAndDeeper {
         deep();
         System.out.println("Now I am back in main.");
     }
+
+    /**The deep method displays a message and
+     * then calls the deeper method*/
+    public static void deep(){
+        System.out.println("I am now in deep.");
+        deeper();
+        System.out.println("Now I am back in deep.");
+    }
 }
