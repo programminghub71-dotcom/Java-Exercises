@@ -8,5 +8,12 @@ public class PassByValue {
 
         //display the value in the number
         System.out.println("number is " + number);
+
+        //call changeMe method, passing the value
+        //in the number as argument
+        changeMe(number);
+
+        //display the value in number again.
+        System.out.println("number is " + number);
     }
 }
