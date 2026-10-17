@@ -4,6 +4,9 @@ package Methods;
  *of an argument is passed into a method*/
 public class PassByValue {
     public static void main(String[] args){
+        int number = 99; //number starts with 99
 
+        //display the value in the number
+        System.out.println("number is " + number);
     }
 }
