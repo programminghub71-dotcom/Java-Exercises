@@ -16,4 +16,16 @@ public class PassByValue {
         //display the value in number again.
         System.out.println("number is " + number);
     }
+
+    /**The changeMe method accepts an argument
+     *and then changes the value of the parament.*/
+    public static void changeMe(int myValue){
+        System.out.println("I am changing the value.");
+
+        //change the myValue parameter
+        myValue = 0;
+
+        //display the value in myValue
+        System.out.println("Now the value is " + myValue);
+    }
 }
