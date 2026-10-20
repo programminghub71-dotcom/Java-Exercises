@@ -4,6 +4,7 @@ package Methods;
  *local variables with the same name*/
 public class LocalVariable {
     public static void main(String[] args){
-
+        texas();
+        california();
     }
 }
