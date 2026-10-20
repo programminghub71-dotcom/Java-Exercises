@@ -29,4 +29,9 @@ the results of the conversion.
 package Methods;
 
 public class CupConverter {
+    public static void main(String[] args){
+        double cups; //number of cups variable
+        double ounces; //number of ounces variable
+
+    }
 }
