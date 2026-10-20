@@ -35,5 +35,8 @@ public class CupConverter {
 
         //get number of cups
         cups = getCups();
+
+        //convert the cups to fluid ounces
+        ounces = cupsToOunces(cups);
     }
 }
