@@ -12,5 +12,9 @@ public class SalesReport {
         String fileName; //name of the file to open
         double totalSales; //total sales for period
         double averageSales; //average daily sales.
+
+        //get name of the file
+        fileName = getFileName();
+
     }
 }
