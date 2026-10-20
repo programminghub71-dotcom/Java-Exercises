@@ -19,5 +19,7 @@ public class SalesReport {
         //get the total sales of the file
         totalSales = getTotalSales(fileName);
 
+        //calculate average
+        averageSales = totalSales / NUM_DAYS;
     }
 }
