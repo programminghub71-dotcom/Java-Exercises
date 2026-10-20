@@ -3,4 +3,10 @@ package Methods;
 /**This program demonstrates that String arguments
  *cannot be changed.*/
 public class PassString {
+    public static void main(String[] args){
+        // create a string object containing "Shakespeare".
+        // the name variable references the object.
+        String name = "Shakespeare";
+
+    }
 }
