@@ -9,5 +9,9 @@ public class ValueReturn {
         //of value1 and value2 as argument. Assign
         //the return value to the total value
         total = sum(value1, value2);
+
+        //display the contents of all these variables.
+        System.out.println("The sum of " + value1 +
+                " and " + value2 + " is " + total);
     }
 }
