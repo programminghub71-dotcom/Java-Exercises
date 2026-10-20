@@ -18,4 +18,11 @@ public class PassString {
         //Display the String referenced by the name variable.
         System.out.println("Back in main, the name is " + name);
     }
+
+    /**The changeName method accepts a String as
+     *its argument and assigns the str parameter
+     *to a new String*/
+    public static void changeName(String str){
+
+    }
 }
