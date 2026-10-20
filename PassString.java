@@ -8,5 +8,9 @@ public class PassString {
         // the name variable references the object.
         String name = "Shakespeare";
 
+        //display the string referenced by the name variable
+        System.out.println("In main, the name is " + name);
+
+
     }
 }
