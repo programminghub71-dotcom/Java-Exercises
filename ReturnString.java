@@ -4,4 +4,9 @@
 package Methods;
 
 public class ReturnString {
+    public static void main(String[] args){
+        String customerName = fullName("John", "Martin");
+
+        System.out.println(customerName);
+    }
 }
