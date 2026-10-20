@@ -15,4 +15,13 @@ public class LocalVariable {
         System.out.println("In texas there are " + birds +
                 " birds.");
     }
+
+    /**The california method also has a local variable
+     *named birds.*/
+    public static void california(){
+        int birds = 3500;
+
+        System.out.println("In california there are " +
+                birds + " birds.");
+    }
 }
