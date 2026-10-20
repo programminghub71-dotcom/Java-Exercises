@@ -4,5 +4,13 @@
 
 package Methods;
 
+import java.io.IOException;
+
 public class SalesReport {
+    public static void main(String[] args) throws IOException {
+        final int NUM_DAYS = 30; //number of days of sales
+        String fileName; //name of the file to open
+        double totalSales; //total sales for period
+        double averageSales; //average daily sales.
+    }
 }
