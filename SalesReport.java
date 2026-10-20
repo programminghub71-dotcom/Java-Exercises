@@ -21,5 +21,9 @@ public class SalesReport {
 
         //calculate average
         averageSales = totalSales / NUM_DAYS;
+
+        //display total and average.
+        displayResults(totalSales, averageSales);
+        System.exit(0);
     }
 }
