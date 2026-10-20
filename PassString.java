@@ -23,6 +23,10 @@ public class PassString {
      *its argument and assigns the str parameter
      *to a new String*/
     public static void changeName(String str){
+        //create a String object containing "Dickens".
+        //assigns it address to the str parameter variable.
+        str = "Dickens";
+
 
     }
 }
