@@ -76,4 +76,15 @@ public class CupConverter {
     public static double cupsToOunces(double numCups){
         return numCups * 8.0;
     }
+
+    /**The displayResults method display a message showing
+     *the results of the conversion.
+     *@param cups a number of cups.
+     *@param ounces a number of ounces*/
+    public static void displayResults(double cups, double ounces){
+        //display the number of ounces
+        JOptionPane.showMessageDialog(null,
+                cups + " cups equals " + ounces +
+                " fluid ounces.");
+    }
 }
