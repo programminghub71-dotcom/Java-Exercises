@@ -16,5 +16,8 @@ public class SalesReport {
         //get name of the file
         fileName = getFileName();
 
+        //get the total sales of the file
+        totalSales = getTotalSales(fileName);
+
     }
 }
