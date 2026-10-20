@@ -68,4 +68,12 @@ public class CupConverter {
         //return the number of cups
         return numCups;
     }
+
+    /**The cupsToOunces method converts a number of cups
+     *to fluid ounces, using the formula 1 cup = 8 fluid ounces.
+     *@param numCups the number of cups to convert.
+     *@return The number of ounces.*/
+    public static double cupsToOunces(double numCups){
+        return numCups * 8.0;
+    }
 }
