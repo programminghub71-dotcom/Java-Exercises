@@ -38,5 +38,9 @@ public class CupConverter {
 
         //convert the cups to fluid ounces
         ounces = cupsToOunces(cups);
+
+        //display the results
+        displayResults(cups, ounces);
+        System.exit(0);
     }
 }
