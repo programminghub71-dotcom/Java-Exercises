@@ -14,5 +14,8 @@ public class PassString {
         //call the changeName method, passing the
         //contents of the name variable as an argument.
         changeName(name);
+
+        //Display the String referenced by the name variable.
+        System.out.println("Back in main, the name is " + name);
     }
 }
