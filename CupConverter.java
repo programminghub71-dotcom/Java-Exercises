@@ -33,5 +33,7 @@ public class CupConverter {
         double cups; //number of cups variable
         double ounces; //number of ounces variable
 
+        //get number of cups
+        cups = getCups();
     }
 }
