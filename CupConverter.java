@@ -28,6 +28,8 @@ the results of the conversion.
 */
 package Methods;
 
+import javax.swing.*;
+
 public class CupConverter {
     public static void main(String[] args){
         double cups; //number of cups variable
@@ -42,5 +44,28 @@ public class CupConverter {
         //display the results
         displayResults(cups, ounces);
         System.exit(0);
+    }
+
+    /**The getCups method prompts the user to enter
+     *a number of cups.
+     *@return The number of cups entered by the user.*/
+    public static double getCups(){
+        String input; // To hold input
+        double numCups; //To hold cups
+
+        //get number of cups from user
+        input = JOptionPane.showInputDialog(
+                "This program converts measurements\n" +
+                "in cups to fluid ounces. For your\n" +
+                "reference the formula is:\n" +
+                "     1 cup = 8 fluid ounces\n\n" +
+                "Enter the number of cups."
+        );
+
+        //convert input to a double
+        numCups = Double.parseDouble(input);
+
+        //return the number of cups
+        return numCups;
     }
 }
