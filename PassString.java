@@ -27,6 +27,8 @@ public class PassString {
         //assigns it address to the str parameter variable.
         str = "Dickens";
 
-
+        //display the String referenced by str.
+        System.out.println("In changeName, the name " +
+                "is now " + str);
     }
 }
