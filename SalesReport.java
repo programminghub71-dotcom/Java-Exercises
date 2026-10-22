@@ -5,7 +5,9 @@
 package Methods;
 
 import javax.swing.*;
+import java.io.File;
 import java.io.IOException;
+import java.util.Scanner;
 
 public class SalesReport {
     public static void main(String[] args) throws IOException {
@@ -41,5 +43,34 @@ public class SalesReport {
 
         //return the file name
         return file;
+    }
+
+    /**The getTotalSales method opens a file,
+     *reads the daily sales amounts, accumulating
+     *the total. The total is returned.
+     *@param filename the name of the file to open.
+     *@return The total of the sales amount*/
+    public static double getTotalSales(String filename) throws IOException{
+        double total = 0.0; //accumulator
+        double sales; //daily sales amount
+
+        //open the file
+        File file = new File(filename);
+        Scanner inputFile = new Scanner(file);
+
+        //loop condition for reading line from the
+        //file, until the end of the file is encountered.
+        while (inputFile.hasNext()){
+            //reads daily sales amount
+            sales = inputFile.nextDouble();
+
+            //add sales to the accumulator
+            total += sales;
+        }
+
+        //close file
+        inputFile.close();
+
+        return total; //returning total sales
     }
 }
