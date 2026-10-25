@@ -31,7 +31,7 @@ public class RetailPriceCalculator {
         double wholeSaleCost = keyboard.nextDouble();
 
         //asking for markUp percentage
-        System.out.println("Enter the markup percentage: ");
+        System.out.print("Enter the markup percentage: ");
         double markUpPercentage = keyboard.nextDouble();
 
         //calling retail price calculator program
