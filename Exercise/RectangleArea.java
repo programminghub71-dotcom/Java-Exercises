@@ -59,10 +59,9 @@ public class RectangleArea {
     public static double getWidth(){
         //asking for the length
         System.out.print("Enter the width of the rectangle: ");
-        double width = keyboard.nextDouble();
 
         //returning length value
-        return width;
+        return keyboard.nextDouble();
     }
 
     /**The getArea method accepts rectangle length and width
