@@ -47,6 +47,6 @@ public class RetailPriceCalculator {
     public static double calculateRetail(double wholesaleCost,
                                          double markUpPercentage){
         //calculating the retail price
-        return (wholesaleCost * markUpPercentage) + wholesaleCost;
+        return wholesaleCost + (wholesaleCost * markUpPercentage / 100);
     }
 }
