@@ -20,4 +20,7 @@ retail price of the item.
 package Methods.Exercise;
 
 public class RetailPriceCalculator {
+    public static void main(String[] args){
+        //calling retail price calculator program
+    }
 }
