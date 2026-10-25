@@ -16,4 +16,7 @@ the method in a complete program.
 package Methods.Exercise;
 
 public class ShowCharMethod {
+    public static void main(String[] args){
+     //calling method
+    }
 }
