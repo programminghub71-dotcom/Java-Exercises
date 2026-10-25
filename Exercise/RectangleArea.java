@@ -24,4 +24,7 @@ display them in an appropriate message on the screen.
 package Methods.Exercise;
 
 public class RectangleArea {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
