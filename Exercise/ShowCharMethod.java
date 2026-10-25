@@ -18,18 +18,16 @@ package Methods.Exercise;
 public class ShowCharMethod {
     public static void main(String[] args){
      //calling method
+        String text = showChar("New York", 2);
+        System.out.println(text);
     }
-y
     /**The showChar Method accepts two arguments string
      *and integer and return it value.
      *@param text The String object reference.
      *@param character The character position which is an integer.
-     *@return return the display value*/
-    public static String showChar(String text, int character){
-        //declaring a char variable
-        char letter = text.charAt(character);
-
-        //returning value
-        return letter + "";
+     **/
+    public static void showChar(String text, int character){
+        //display the character at the specified position
+        System.out.println(text.charAt(character));
     }
 }
