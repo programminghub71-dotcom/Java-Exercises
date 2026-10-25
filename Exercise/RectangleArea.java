@@ -44,4 +44,18 @@ public class RectangleArea {
         //returning length value
         return length;
     }
+
+    /**The getWidth method ask the user for the
+     *rectangle width and return it value*/
+    public static double getWidth(){
+        //scanner object class for reading input
+        Scanner keyboard = new Scanner(System.in);
+
+        //asking for the length
+        System.out.print("Enter the width of the rectangle: ");
+        double width = keyboard.nextDouble();
+
+        //returning length value
+        return width;
+    }
 }
