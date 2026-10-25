@@ -49,10 +49,9 @@ public class RectangleArea {
     public static double getLength(){
         //asking for the length
         System.out.print("Enter the length of the rectangle: ");
-        double length = keyboard.nextDouble();
 
         //returning length value
-        return length;
+        return keyboard.nextDouble();
     }
 
     /**The getWidth method ask the user for the
@@ -68,7 +67,7 @@ public class RectangleArea {
 
     /**The getArea method accepts rectangle length and width
      *as arguments return it area.
-     *@param length The length of the rectangle.
+     *@param lePaint Job Estimator programngth The length of the rectangle.
      *@param width The width of the rectangle.
      *@return return the area by multiplying the length
      *and the width.*/
