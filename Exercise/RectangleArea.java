@@ -26,6 +26,10 @@ package Methods.Exercise;
 import java.util.Scanner;
 
 public class RectangleArea {
+    //declaring the scanner class to be shared
+    //and used by the other method
+    private static Scanner keyboard = new Scanner(System.in);
+
     public static void main(String[] args){
         //asking for length
         double length = getLength();
