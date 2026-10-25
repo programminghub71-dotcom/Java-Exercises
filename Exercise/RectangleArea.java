@@ -29,6 +29,9 @@ public class RectangleArea {
     public static void main(String[] args){
         //asking for length
         double length = getLength();
+
+        //asking for width
+        double width = getWidth();
     }
 
     /**The getLength method ask the user for the
