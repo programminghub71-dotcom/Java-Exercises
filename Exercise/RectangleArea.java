@@ -27,7 +27,8 @@ import java.util.Scanner;
 
 public class RectangleArea {
     public static void main(String[] args){
-        //calling methods
+        //asking for length
+        double length = getLength();
     }
 
     /**The getLength method ask the user for the
