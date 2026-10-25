@@ -35,6 +35,9 @@ public class RectangleArea {
 
         //calculating area
         double area = getArea(length, width);
+
+        //displaying results
+        displayData(length, width, area);
     }
 
     /**The getLength method ask the user for the
