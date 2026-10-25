@@ -18,8 +18,7 @@ package Methods.Exercise;
 public class ShowCharMethod {
     public static void main(String[] args){
      //calling method
-        String text = showChar("New York", 2);
-        System.out.println(text);
+        showChar("New York", 2);
     }
     /**The showChar Method accepts two arguments string
      *and integer and return it value.
