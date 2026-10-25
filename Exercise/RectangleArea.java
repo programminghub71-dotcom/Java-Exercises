@@ -28,7 +28,7 @@ import java.util.Scanner;
 public class RectangleArea {
     //declaring the scanner class to be shared
     //and used by the other method
-    private static Scanner keyboard = new Scanner(System.in);
+    private static final Scanner keyboard = new Scanner(System.in);
 
     public static void main(String[] args){
         //asking for length
@@ -47,9 +47,6 @@ public class RectangleArea {
     /**The getLength method ask the user for the
      *rectangle length and return it value*/
     public static double getLength(){
-        //scanner object class for reading input
-        Scanner keyboard = new Scanner(System.in);
-
         //asking for the length
         System.out.print("Enter the length of the rectangle: ");
         double length = keyboard.nextDouble();
