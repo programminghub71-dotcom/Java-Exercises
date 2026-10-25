@@ -19,4 +19,17 @@ public class ShowCharMethod {
     public static void main(String[] args){
      //calling method
     }
+y
+    /**The showChar Method accepts two arguments string
+     *and integer and return it value.
+     *@param text The String object reference.
+     *@param character The character position which is an integer.
+     *@return return the display value*/
+    public static String showChar(String text, int character){
+        //declaring a char variable
+        char letter = text.charAt(character);
+
+        //returning value
+        return letter + "";
+    }
 }
