@@ -23,8 +23,24 @@ display them in an appropriate message on the screen.
 */
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class RectangleArea {
     public static void main(String[] args){
         //calling methods
+    }
+
+    /**The getLength method ask the user for the
+     *rectangle length and return it value*/
+    public static double getLength(){
+        //scanner object class for reading input
+        Scanner keyboard = new Scanner(System.in);
+
+        //asking for the length
+        System.out.print("Enter the length of the rectangle: ");
+        double length = keyboard.nextDouble();
+
+        //returning length value
+        return length;
     }
 }
