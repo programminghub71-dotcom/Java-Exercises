@@ -61,4 +61,15 @@ public class RectangleArea {
         //returning length value
         return width;
     }
+
+    /**The getArea method accepts rectangle length and width
+     *as arguments return it area.
+     *@param length The length of the rectangle.
+     *@param width The width of the rectangle.
+     *@return return the area by multiplying the length
+     *and the width.*/
+    public static double getArea(double length, double width){
+        //calculating the area
+        return length * width;
+    }
 }
