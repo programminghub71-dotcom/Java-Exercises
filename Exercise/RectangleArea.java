@@ -87,9 +87,9 @@ public class RectangleArea {
      *@param area The rectangle area.*/
     public static void displayData(double length, double width,
                                    double area){
+        System.out.printf("Length: %.2f%n", length);
+        System.out.printf("Width: %.2f%n", width);
+        System.out.printf("Area: %.2f%n", area);
 
-        System.out.printf("The area of the length and width of " +
-                "the rectangle is" +
-                " %.2f", length, width, area);
     }
 }
