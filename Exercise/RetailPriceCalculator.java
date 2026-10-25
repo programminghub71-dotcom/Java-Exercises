@@ -35,6 +35,8 @@ public class RetailPriceCalculator {
         double markUpPercentage = keyboard.nextDouble();
 
         //calling retail price calculator program
+        double retailPrice = calculateRetail(wholeSaleCost, markUpPercentage);
+        System.out.println(retailPrice);
     }
 
     /**The calculateRetail method receives the wholesale cost
