@@ -23,4 +23,15 @@ public class RetailPriceCalculator {
     public static void main(String[] args){
         //calling retail price calculator program
     }
+
+    /**The calculateRetail method receives the wholesale cost
+     *and the markup percentage and returning retail price.
+     *@param wholesaleCost The wholesale cost of the item.
+     *@param markUpPercentage The markup percentage of the item.
+     *@return returning the retail price*/
+    public static double calculateRetail(double wholesaleCost,
+                                         double markUpPercentage){
+        //calculating the retail price
+        return (wholesaleCost * markUpPercentage) + wholesaleCost;
+    }
 }
