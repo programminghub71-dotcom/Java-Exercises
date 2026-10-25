@@ -19,8 +19,21 @@ retail price of the item.
 
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class RetailPriceCalculator {
     public static void main(String[] args){
+        //creating a scanner object for user input
+        Scanner keyboard = new Scanner(System.in);
+
+        //asking for wholesale cost
+        System.out.print("Enter the wholesale cost for the item: ");
+        double wholeSaleCost = keyboard.nextDouble();
+
+        //asking for markUp percentage
+        System.out.println("Enter the markup percentage: ");
+        double markUpPercentage = keyboard.nextDouble();
+
         //calling retail price calculator program
     }
 
