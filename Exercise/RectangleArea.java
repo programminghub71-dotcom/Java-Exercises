@@ -88,7 +88,8 @@ public class RectangleArea {
     public static void displayData(double length, double width,
                                    double area){
 
-        System.out.println("The rectangle length " + length +
-                " and width " + width + " is " + area);
+        System.out.printf("The area of the length and width of " +
+                "the rectangle is" +
+                " %.2f", length, width, area);
     }
 }
