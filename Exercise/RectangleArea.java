@@ -75,4 +75,17 @@ public class RectangleArea {
         //calculating the area
         return length * width;
     }
+
+    /**The displayData method accept the rectangle length,
+     *width and area as arguments and display them in
+     * appropriate message on the screen.
+     *@param length The rectangle length.
+     *@param width The rectangle width.
+     *@param area The rectangle area.*/
+    public static void displayData(double length, double width,
+                                   double area){
+
+        System.out.println("The rectangle length " + length +
+                " and width " + width + " is " + area);
+    }
 }
