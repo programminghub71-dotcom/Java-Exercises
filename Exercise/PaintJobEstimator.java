@@ -18,4 +18,7 @@ Then it should display the data on the screen.
 package Methods.Exercise;
 
 public class PaintJobEstimator {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
