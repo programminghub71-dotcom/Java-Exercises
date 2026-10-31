@@ -52,6 +52,9 @@ public class PaintJobEstimator {
 
         //charges per labour
         double chargesPerLabour = getLabourCharges(hoursOfLabour);
+
+        //total cost of paint
+        double totalCost = getTotalPaintCost(paintCost, chargesPerLabour);
     }
 
     /**User Input information about number of
@@ -114,5 +117,16 @@ public class PaintJobEstimator {
      *@return the hours calculated.*/
     public static double getLabourCharges(int hours){
         return Math.ceil(hours * CHARGES_PER_HOUR_OF_LABOUR);
+    }
+
+    /**The getTotalPaintCost of the paint job calculates
+     *the cost of the paint and charges of labour.
+     * formulae: cost of paint plus charges of labour.
+     *@param paintCost cost of paint.
+     *@param labourCharges charges of labour.
+     *@return the total cost.*/
+    public static double getTotalPaintCost(double paintCost,
+                                        double labourCharges){
+        return paintCost + labourCharges;
     }
 }
