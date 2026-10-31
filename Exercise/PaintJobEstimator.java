@@ -55,6 +55,10 @@ public class PaintJobEstimator {
 
         //total cost of paint
         double totalCost = getTotalPaintCost(paintCost, chargesPerLabour);
+
+        //Output display
+        displayData(gallonsOfPaint, hoursOfLabour, paintCost,
+                chargesPerLabour, totalCost);
     }
 
     /**User Input information about number of
@@ -128,5 +132,28 @@ public class PaintJobEstimator {
     public static double getTotalPaintCost(double paintCost,
                                         double labourCharges){
         return paintCost + labourCharges;
+    }
+
+    /**The displayData method show the outputs of
+     *the method and their calls.
+     *@param gallons number of gallons.
+     *@param hours hours of labour required.
+     *@param paintCost cost of paint.
+     *@param labourCharges charges per labour.
+     *@param totalCost total cost of paint.*/
+    public static void displayData(double gallons,
+                                   double hours, double paintCost,
+                                   double labourCharges,
+                                   double totalCost){
+        System.out.printf("Number of gallons of paint required: " +
+                "%.2f%n", gallons);
+        System.out.printf("Hours of labour required: " +
+                "%.2f%n", hours);
+        System.out.printf("Cost of paint: " +
+                "%.2f%n", paintCost);
+        System.out.printf("Charges of labour: " +
+                "%.2f%n", labourCharges);
+        System.out.printf("Total Paint Job Cost: " +
+                "%.2f%n", totalCost);
     }
 }
