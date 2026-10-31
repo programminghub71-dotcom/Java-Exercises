@@ -49,6 +49,9 @@ public class PaintJobEstimator {
 
         //cost of paint
         double paintCost = getCostOfPaint(gallonsOfPaint, paintPricePerGallon);
+
+        //charges per labour
+        double chargesPerLabour = getLabourCharges(hoursOfLabour);
     }
 
     /**User Input information about number of
@@ -102,5 +105,14 @@ public class PaintJobEstimator {
     public static double getCostOfPaint(double gallonOfPaint,
                                         double pricePerGallon){
         return Math.ceil(gallonOfPaint * pricePerGallon);
+    }
+
+    /**The getLabourCharges accept hours as an argument
+     *and calculates the charges of each labour
+     * formulae: hours times charges of labour per hour.
+     *@param hours hours of labour
+     *@return the hours calculated.*/
+    public static double getLabourCharges(int hours){
+        return Math.ceil(hours * CHARGES_PER_HOUR_OF_LABOUR);
     }
 }
