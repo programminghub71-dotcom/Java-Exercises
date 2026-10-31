@@ -21,11 +21,13 @@ public class PaintJobEstimator {
     //declaring constants variables in the
     //main class to be accessed by other methods.
     final static int SQUARE_FEET_OF_WALL_SPACE = 115;
-    final static int HOURS_OF_LABOUR = 18;
+    final static int HOURS_OF_LABOUR = 8;
     final static int A_GALLON_OF_PAINT = 1;
     final static double CHARGES_PER_HOUR_OF_LABOUR = 18.00;
 
     public static void main(String[] args){
         //calling methods
     }
+
+
 }
