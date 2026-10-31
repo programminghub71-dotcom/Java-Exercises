@@ -30,7 +30,16 @@ public class PaintJobEstimator {
     private static final int A_GALLON_OF_PAINT = 1;
 
     public static void main(String[] args){
+        //calling methods for user prompts
+        int rooms = numberOfRooms();
+        double paintPricePerGallon = priceOfPaintPerGallon();
 
+        //total wall space calculations for multiple rooms
+        double totalWallSpace = 0;
+        for (int count = 1; count <= rooms; count++){
+            double wallSpace = squareFeetOfWallSpace();
+            totalWallSpace += wallSpace;
+        }
     }
 
     /**User Input information about number of
