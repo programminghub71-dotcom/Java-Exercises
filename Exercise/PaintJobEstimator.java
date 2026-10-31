@@ -43,6 +43,9 @@ public class PaintJobEstimator {
 
         //number of gallons of paint required.
         double gallonsOfPaint = numberOfGallonsOfPaint(totalWallSpace);
+
+        //hours of labour required
+        int hoursOfLabour = getHoursOfLabour(totalWallSpace);
     }
 
     /**User Input information about number of
@@ -73,5 +76,17 @@ public class PaintJobEstimator {
      *@return the value.*/
     public static double numberOfGallonsOfPaint(double totalWallSpace){
         return Math.ceil(totalWallSpace / SQUARE_FEET_OF_WALL_SPACE);
+    }
+
+    /**The getHoursOfLabour method accepts the total
+     *wall space as an argument and calculate the
+     *required hours of labor used in the job.
+     *formulae: total wall space divided by
+     *square feet of wall space times the hours of the labour
+     *@param totalWallSpace the total wall space of the room.
+     *@return the calculated hours.*/
+    public static int getHoursOfLabour(double totalWallSpace){
+        return (int) (Math.ceil(totalWallSpace / SQUARE_FEET_OF_WALL_SPACE)
+                        * HOURS_OF_LABOUR);
     }
 }
