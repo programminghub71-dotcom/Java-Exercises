@@ -46,6 +46,9 @@ public class PaintJobEstimator {
 
         //hours of labour required
         int hoursOfLabour = getHoursOfLabour(totalWallSpace);
+
+        //cost of paint
+        double paintCost = getCostOfPaint(gallonsOfPaint, paintPricePerGallon);
     }
 
     /**User Input information about number of
@@ -88,5 +91,16 @@ public class PaintJobEstimator {
     public static int getHoursOfLabour(double totalWallSpace){
         return (int) (Math.ceil(totalWallSpace / SQUARE_FEET_OF_WALL_SPACE)
                         * HOURS_OF_LABOUR);
+    }
+
+    /**The getCostOfPaint accepts the number of gallons
+     *of paint and the price per gallon of paint.
+     * formulae: gallon of paint times price per gallon
+     *@param gallonOfPaint number of gallon of paint.
+     *@param pricePerGallon price of paint per gallon.
+     *@return the cost of paint.*/
+    public static double getCostOfPaint(double gallonOfPaint,
+                                        double pricePerGallon){
+        return Math.ceil(gallonOfPaint * pricePerGallon);
     }
 }
