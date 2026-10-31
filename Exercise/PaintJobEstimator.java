@@ -40,6 +40,9 @@ public class PaintJobEstimator {
             double wallSpace = squareFeetOfWallSpace();
             totalWallSpace += wallSpace;
         }
+
+        //number of gallons of paint required.
+        double gallonsOfPaint = numberOfGallonsOfPaint(totalWallSpace);
     }
 
     /**User Input information about number of
@@ -59,5 +62,16 @@ public class PaintJobEstimator {
         System.out.print("Enter the square feet of " +
                 "wall space in each room: ");
         return keyboard.nextDouble();
+    }
+
+    /**The numberOfGallonsOfPaint method takes
+     *the total wall space of each room as argument
+     *and returns the calculation of gallons of paint.
+     * which it formulae is total wall space divided
+     *by the square feet of the wall space.
+     *@param totalWallSpace the total wall space of the room.
+     *@return the value.*/
+    public static double numberOfGallonsOfPaint(double totalWallSpace){
+        return Math.ceil(totalWallSpace / SQUARE_FEET_OF_WALL_SPACE);
     }
 }
