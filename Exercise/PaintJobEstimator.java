@@ -22,12 +22,11 @@ import java.util.Scanner;
 public class PaintJobEstimator {
     //declaring constant variables as private to be
     // used by methods and the scanner class
-    private final static Scanner keyboard = new Scanner(System.in);
+    private static final Scanner keyboard = new Scanner(System.in);
 
     private static final int SQUARE_FEET_OF_WALL_SPACE = 115;
     private static final int HOURS_OF_LABOUR = 8;
     private static final double CHARGES_PER_HOUR_OF_LABOUR = 18.00;
-    private static final int A_GALLON_OF_PAINT = 1;
 
     public static void main(String[] args){
         //calling methods for user prompts
@@ -37,7 +36,7 @@ public class PaintJobEstimator {
         //total wall space calculations for multiple rooms
         double totalWallSpace = 0;
         for (int count = 1; count <= rooms; count++){
-            double wallSpace = squareFeetOfWallSpace();
+            double wallSpace = squareFeetOfWallSpace(count);
             totalWallSpace += wallSpace;
         }
 
@@ -74,9 +73,9 @@ public class PaintJobEstimator {
         return keyboard.nextDouble();
     }
 
-    public static double squareFeetOfWallSpace(){
+    public static double squareFeetOfWallSpace(int roomNumber){
         System.out.print("Enter the square feet of " +
-                "wall space in each room: ");
+                "wall space for room " + roomNumber + ": ");
         return keyboard.nextDouble();
     }
 
@@ -150,10 +149,10 @@ public class PaintJobEstimator {
         System.out.printf("Hours of labour required: " +
                 "%.2f%n", hours);
         System.out.printf("Cost of paint: " +
-                "%.2f%n", paintCost);
+                "$%.2f%n", paintCost);
         System.out.printf("Charges of labour: " +
-                "%.2f%n", labourCharges);
+                "$%.2f%n", labourCharges);
         System.out.printf("Total Paint Job Cost: " +
-                "%.2f%n", totalCost);
+                "$%.2f%n", totalCost);
     }
 }
