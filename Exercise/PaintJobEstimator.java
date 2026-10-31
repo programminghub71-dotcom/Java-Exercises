@@ -33,4 +33,22 @@ public class PaintJobEstimator {
 
     }
 
+    /**User Input information about number of
+     *rooms to be painted, price of paint per gallon
+     *and square feet of wall space of each room*/
+    public static int numberOfRooms(){
+        System.out.print("Enter the number of rooms to be painted: ");
+        return keyboard.nextInt();
+    }
+
+    public static double priceOfPaintPerGallon(){
+        System.out.print("Enter the price of paint per gallon: ");
+        return keyboard.nextDouble();
+    }
+
+    public static double squareFeetOfWallSpace(){
+        System.out.print("Enter the square feet of " +
+                "wall space in each room: ");
+        return keyboard.nextDouble();
+    }
 }
