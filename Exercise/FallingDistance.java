@@ -21,6 +21,10 @@ public class FallingDistance {
 
     public static void main(String[] args){
         //calling methods
+        double distance = fallingDistance(100);
+
+        for (int count = 1; count <= 10; count++)
+            System.out.println(distance);
     }
 
     /**The fallingDistance method accepts time(seconds) as
