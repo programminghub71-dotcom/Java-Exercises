@@ -16,7 +16,19 @@ values 1 through 10 as arguments, and displays the return value.
 package Methods.Exercise;
 
 public class FallingDistance {
+    //constant declaration at class level
+    private static final double GRAVITY = 9.8;
+
     public static void main(String[] args){
         //calling methods
+    }
+
+    /**The fallingDistance method accepts time(seconds) as
+     *an argument and return the distance(meters) that the
+     *object has fallen during the time interval.
+     *@param time amount of time in seconds.
+     *@return the distance*/
+    public static double fallingDistance(int time){
+        return (double) 1 / 2 * (GRAVITY * Math.pow(time, 2));
     }
 }
