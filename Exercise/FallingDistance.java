@@ -16,4 +16,7 @@ values 1 through 10 as arguments, and displays the return value.
 package Methods.Exercise;
 
 public class FallingDistance {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
