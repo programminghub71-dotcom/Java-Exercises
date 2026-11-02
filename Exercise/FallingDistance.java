@@ -32,7 +32,7 @@ public class FallingDistance {
      *object has fallen during the time interval.
      *@param time amount of time in seconds.
      *@return the distance*/
-    public static double fallingDistance(int time){
-        return (double) 1 / 2 * (GRAVITY * Math.pow(time, 2));
+    public static double fallingDistance(double time){
+        return 0.5 * GRAVITY * Math.pow(time, 2);
     }
 }
