@@ -16,4 +16,13 @@ public class CelsiusTemperatureTable {
     public static void main(String[] args){
         //calling methods
     }
+
+    /**The celsius method accepts a fahrenheit temperature
+     *as an argument and return the temperature converted
+     *to celsius.
+     *@param fahrenheit temperature value
+     *@return celsius*/
+    public static double celsius(double fahrenheit){
+        return  (double) 5 / 9 * (fahrenheit - 32);
+    }
 }
