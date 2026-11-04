@@ -13,4 +13,7 @@ and their Celsius equivalents.
 package Methods.Exercise;
 
 public class CelsiusTemperatureTable {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
