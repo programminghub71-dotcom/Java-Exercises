@@ -15,6 +15,11 @@ package Methods.Exercise;
 public class CelsiusTemperatureTable {
     public static void main(String[] args){
         //calling methods
+        for (int count = 0; count <= 20; count++ ){
+            double fahrenheit = celsius(count);
+            System.out.printf("Fahrenheit: %.2f F \t\t " +
+                    "Celsius: %.2f C%n", count, fahrenheit);
+        }
     }
 
     /**The celsius method accepts a fahrenheit temperature
