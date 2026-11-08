@@ -20,8 +20,26 @@ Below 60                F
 
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class TestAverageGrade {
     public static void main(String[] args){
         //calling methods
+        //asking for test scores in a loop.
+        double testScore = 0;
+        for (int count = 1; count <= 5; count++){
+            double scores = getTestScore(count);
+            testScore += scores;
+        }
+    }
+
+    /**The getTestScore ask for test scores by the user.
+     *@param testScore for entering test score.
+     *@return the value*/
+    public static double getTestScore(double testScore){
+        Scanner keyboard = new Scanner(System.in);
+
+        System.out.print("Enter the score for test " + testScore);
+        return keyboard.nextDouble();
     }
 }
