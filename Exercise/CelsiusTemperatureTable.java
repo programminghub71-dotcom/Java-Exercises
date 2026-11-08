@@ -18,7 +18,7 @@ public class CelsiusTemperatureTable {
         for (int count = 0; count <= 20; count++ ){
             double fahrenheit = celsius(count);
             System.out.printf("Fahrenheit: %.2f F \t\t " +
-                    "Celsius: %.2f C%n", count, fahrenheit);
+                    "Celsius: %.2f C%n", (double)count, fahrenheit);
         }
     }
 
