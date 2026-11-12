@@ -36,10 +36,24 @@ public class TestAverageGrade {
     /**The getTestScore ask for test scores by the user.
      *@param testScore for entering test score.
      *@return the value*/
-    public static double getTestScore(double testScore){
+    public static double getTestScore(int testScore){
         Scanner keyboard = new Scanner(System.in);
 
-        System.out.print("Enter the score for test " + testScore);
-        return keyboard.nextDouble();
+        System.out.print("Enter score for test " + testScore + ": ");
+        return keyboard.nextInt();
+    }
+
+    /**The calcAverage method accept five test scores as
+     *argument and return the average.
+     *@param score1 test score number one.
+     *@param score2 test score number two.
+     *@param score3 test score number three.
+     *@param score4 test score number four.
+     *@param score5 test score number five.
+     *@return average of the five scores.*/
+    public static double calcAverage(double score1, double score2,
+                                     double score3, double score4,
+                                     double score5){
+        return (score1 + score2 + score3 + score4 + score5) / 5.0;
     }
 }
