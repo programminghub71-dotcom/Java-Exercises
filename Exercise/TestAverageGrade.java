@@ -23,6 +23,9 @@ package Methods.Exercise;
 import java.util.Scanner;
 
 public class TestAverageGrade {
+    //scanner at class level
+    private static final Scanner keyboard = new Scanner(System.in);
+
     public static void main(String[] args){
         //calling methods
         //asking for test scores in a loop.
@@ -37,8 +40,6 @@ public class TestAverageGrade {
      *@param testScore for entering test score.
      *@return the value*/
     public static double getTestScore(int testScore){
-        Scanner keyboard = new Scanner(System.in);
-
         System.out.print("Enter score for test " + testScore + ": ");
         return keyboard.nextInt();
     }
