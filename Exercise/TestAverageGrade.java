@@ -34,6 +34,12 @@ public class TestAverageGrade {
             double scores = getTestScore(count);
             testScore += scores;
         }
+
+        //variable declaration for scores
+        double score1 = 0, score2 = 0, score3 = 0, score4 = 0, score5 = 0;
+
+        //average calculation
+        double average = calcAverage(score1, score2, score3, score4, score5);
     }
 
     /**The getTestScore ask for test scores by the user.
@@ -41,7 +47,7 @@ public class TestAverageGrade {
      *@return the value*/
     public static double getTestScore(int testScore){
         System.out.print("Enter score for test " + testScore + ": ");
-        return keyboard.nextInt();
+        return keyboard.nextDouble();
     }
 
     /**The calcAverage method accept five test scores as
