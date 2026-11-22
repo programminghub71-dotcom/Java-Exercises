@@ -38,6 +38,9 @@ public class TestAverageGrade {
 
         //average calculation
         double average = calcAverage(score1, score2, score3, score4, score5);
+
+        //displaying results
+        displayResult(score1, score2, score3, score4, score5, average);
     }
 
     /**The getTestScore ask for test scores by the user.
@@ -79,5 +82,35 @@ public class TestAverageGrade {
             return 'B';
 
         return 'A';
+    }
+
+    /**The displayResults accepts five scores and
+     *display their output
+     *@param score1 first score.
+     *@param score2 second score.
+     *@param score3 third score.
+     *@param score4 fourth score.
+     *@param score5 fifth score.
+     *@param average average score*/
+    private static void displayResult(double score1,
+                                      double score2,
+                                      double score3,
+                                      double score4,
+                                      double score5,
+                                      double average){
+        //displaying results with the determineGrade method
+        System.out.println("Grade for Test 1: " +
+                determineGrade(score1));
+        System.out.println("Grade for Test 2: " +
+                determineGrade(score2));
+        System.out.println("Grade for Test 3: " +
+                determineGrade(score3));
+        System.out.println("Grade for Test 4: " +
+                determineGrade(score4));
+        System.out.println("Grade for Test 5: " +
+                determineGrade(score5));
+
+        //displaying average
+        System.out.println("Average test score: " + average);
     }
 }
