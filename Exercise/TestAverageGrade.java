@@ -28,15 +28,13 @@ public class TestAverageGrade {
 
     public static void main(String[] args){
         //calling methods
-        //asking for test scores in a loop.
-        double testScore = 0;
-        for (int count = 1; count <= 5; count++){
-            double scores = getTestScore(count);
-            testScore += scores;
-        }
+       //collect five test scores and store them in variables
+        double score1 = getTestScore(1);
+        double score2 = getTestScore(2);
+        double score3 = getTestScore(3);
+        double score4 = getTestScore(4);
+        double score5 = getTestScore(5);
 
-        //variable declaration for scores
-        double score1 = 0, score2 = 0, score3 = 0, score4 = 0, score5 = 0;
 
         //average calculation
         double average = calcAverage(score1, score2, score3, score4, score5);
@@ -62,5 +60,24 @@ public class TestAverageGrade {
                                      double score3, double score4,
                                      double score5){
         return (score1 + score2 + score3 + score4 + score5) / 5.0;
+    }
+
+    /**
+     * The determineGrade accept a test score as an
+     * argument and return a grade for the score.
+     * @param testScore score for the test.
+     * @return letter grade.
+     */
+    public static char determineGrade(double testScore){
+        if (testScore < 60)
+            return 'F';
+        if (testScore < 70)
+            return 'D';
+        if (testScore < 80)
+            return 'C';
+        if (testScore < 90)
+            return 'B';
+
+        return 'A';
     }
 }
