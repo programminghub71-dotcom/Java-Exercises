@@ -78,6 +78,14 @@ public class ConversionProgram {
 
 
     public static void main(String[] args){
+        //asking user for distance in meters
+        double distanceInMeters = getDistanceInMeters();
+    }
 
+    /**The getDistanceInMeters ask input for distance in meters.
+     *@return the value*/
+    public static double getDistanceInMeters(){
+        System.out.print("Enter a distance in meters: ");
+        return keyboard.nextDouble();
     }
 }
