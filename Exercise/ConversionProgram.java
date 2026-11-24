@@ -66,7 +66,17 @@ Bye
 */
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class ConversionProgram {
+    //declaring constants variables and the scanner class
+    private static final Scanner keyboard = new Scanner(System.in);
+
+    private static final double KILOMETERS_CONVERSION = 0.001;
+    private static final double INCHES_CONVERSION = 39.37;
+    private static final double FEET_CONVERSION = 3.281;
+
+
     public static void main(String[] args){
 
     }
