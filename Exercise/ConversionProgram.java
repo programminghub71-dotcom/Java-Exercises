@@ -88,4 +88,14 @@ public class ConversionProgram {
         System.out.print("Enter a distance in meters: ");
         return keyboard.nextDouble();
     }
+
+    /**The getUserMenuSelection method displays the selections of
+     *menus entered by the user.*/
+    private static void getUserMenuSelection(){
+        System.out.println(" 1. Convert to kilometers ");
+        System.out.println(" 2. Convert to inches ");
+        System.out.println(" 3. Convert to feet ");
+        System.out.println(" 4. Quit the program ");
+
+    }
 }
