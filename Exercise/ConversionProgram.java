@@ -98,4 +98,14 @@ public class ConversionProgram {
         System.out.println(" 4. Quit the program ");
 
     }
+
+    /**The showKilometers method accepts the number of
+     *meters as argument and return argument converted
+     *to kilometers.
+     *@param meters number of meters
+     *@return converted meter to kilometer*/
+    public static void showKilometers(double meters){
+        double kilometers = meters * KILOMETERS_CONVERSION;
+        System.out.println(meters + " meters is " + kilometers + "kilometers.");
+    }
 }
