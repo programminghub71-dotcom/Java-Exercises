@@ -118,4 +118,13 @@ public class ConversionProgram {
         double inches = meters * INCHES_CONVERSION;
         System.out.println(meters + " meters is " + inches + " inches.");
     }
+
+    /**The showFeet method accepts the number of meters
+     *as an argument.
+     *@param meters number of meters.
+     *display converted meters to feet.*/
+    public static void showFeet(double meters){
+        double feet = meters * FEET_CONVERSION;
+        System.out.println(meters + " meters is " + feet + " feet.");
+    }
 }
