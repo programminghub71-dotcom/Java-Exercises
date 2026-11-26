@@ -103,9 +103,19 @@ public class ConversionProgram {
      *meters as argument and return argument converted
      *to kilometers.
      *@param meters number of meters
-     *@return converted meter to kilometer*/
+     *display converted meter to kilometer*/
     public static void showKilometers(double meters){
         double kilometers = meters * KILOMETERS_CONVERSION;
-        System.out.println(meters + " meters is " + kilometers + "kilometers.");
+        System.out.println(meters + " meters is " + kilometers + " kilometers.");
+    }
+
+    /**The showInches method accepts the number of
+     *meters as argument and return argument converted
+     *to inches.
+     *@param meters number of meters
+     *display converted meter to inches.*/
+    public static void showInches(double meters){
+        double inches = meters * INCHES_CONVERSION;
+        System.out.println(meters + " meters is " + inches + " inches.");
     }
 }
