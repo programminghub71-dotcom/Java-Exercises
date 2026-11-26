@@ -80,6 +80,11 @@ public class ConversionProgram {
     public static void main(String[] args){
         //asking user for distance in meters
         double distanceInMeters = getDistanceInMeters();
+
+        //asking for choice selection
+        System.out.print("Enter your choice: ");
+        int choice = keyboard.nextInt();
+
     }
 
     /**The getDistanceInMeters ask input for distance in meters.
