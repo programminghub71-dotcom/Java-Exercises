@@ -91,7 +91,7 @@ public class ConversionProgram {
 
     /**The getUserMenuSelection method displays the selections of
      *menus entered by the user.*/
-    private static void getUserMenuSelection(){
+    private static void menu(){
         System.out.println(" 1. Convert to kilometers ");
         System.out.println(" 2. Convert to inches ");
         System.out.println(" 3. Convert to feet ");
