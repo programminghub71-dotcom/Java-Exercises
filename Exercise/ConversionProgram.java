@@ -81,9 +81,41 @@ public class ConversionProgram {
         //asking user for distance in meters
         double distanceInMeters = getDistanceInMeters();
 
-        //asking for choice selection
-        System.out.print("Enter your choice: ");
-        int choice = keyboard.nextInt();
+        //initializing choice variable
+        int choice = 0;
+
+        //displaying menu as long as choice is not 4
+        while (choice != 4){
+            //menu options display
+            menu();
+
+            //asking choice input
+            System.out.print("Enter your choice: ");
+            choice = keyboard.nextInt();
+
+            //displayinbag conversions depending on
+            //menu selections
+            switch (choice){
+                case 1:
+                    showKilometers(distanceInMeters);
+                    break;
+
+                case 2:
+                    showInches(distanceInMeters);
+                    break;
+
+                case 3:
+                    showFeet(distanceInMeters);
+                    break;
+
+                case 4:
+                    System.out.println("Bye");
+                    break;
+
+                default:
+                    System.out.println("Error! Invalid choice number");
+            }
+        }
 
     }
 
