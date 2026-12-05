@@ -93,7 +93,7 @@ public class ConversionProgram {
             System.out.print("Enter your choice: ");
             choice = keyboard.nextInt();
 
-            //displayinbag conversions depending on
+            //displaying conversions depending on
             //menu selections
             switch (choice){
                 case 1:
@@ -123,7 +123,16 @@ public class ConversionProgram {
      *@return the value*/
     public static double getDistanceInMeters(){
         System.out.print("Enter a distance in meters: ");
-        return keyboard.nextDouble();
+        double distance = keyboard.nextDouble();
+
+        //validating input
+        while (distance < 0){
+            System.out.print("Distance cannot be a negative " +
+                    "number.\nEnter a distance in meters: ");
+            distance = keyboard.nextDouble();
+        }
+
+        return distance;
     }
 
     /**The getUserMenuSelection method displays the selections of
