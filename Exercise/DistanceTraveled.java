@@ -13,4 +13,14 @@ public class DistanceTraveled {
     public static void main(String[] args){
         //calling methods
     }
+
+    /**The distance method accept speed and time as
+     *arguments and return the distance the vehicle
+     *has traveled.
+     *@param speed speed of vehicle.
+     *@param time time taken by vehicle.
+     *@return distance */
+    public static double distance(double speed, double time){
+        return speed * time;
+    }
 }
