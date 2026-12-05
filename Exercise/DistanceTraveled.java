@@ -10,4 +10,7 @@ wrote in Chapter 4 (Programming Challenge 2) to use the method.
 package Methods.Exercise;
 
 public class DistanceTraveled {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
