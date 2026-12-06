@@ -22,6 +22,11 @@ public class DistanceTraveled {
 
         System.out.print("Enter the time traveled by the vehicle: ");
         int time = keyboard.nextInt();
+
+        //calling distance
+        double getDistance = distance(speed, time);
+        System.out.println("The distance taken by the vehicle " +
+                        "is " + getDistance + " meters.");
     }
 
     /**The distance method accept speed and time as
