@@ -9,7 +9,11 @@ wrote in Chapter 4 (Programming Challenge 2) to use the method.
 
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class DistanceTraveled {
+    private static final Scanner keyboard = new Scanner(System.in);
+
     public static void main(String[] args){
         //calling methods
     }
