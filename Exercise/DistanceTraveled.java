@@ -16,6 +16,12 @@ public class DistanceTraveled {
 
     public static void main(String[] args){
         //calling methods
+        //asking for speed and time
+        System.out.print("Enter the vehicle speed in miles-per-hour: ");
+        int speed = keyboard.nextInt();
+
+        System.out.print("Enter the time traveled by the vehicle: ");
+        int time = keyboard.nextInt();
     }
 
     /**The distance method accept speed and time as
