@@ -18,10 +18,10 @@ public class DistanceTraveled {
         //calling methods
         //asking for speed and time
         System.out.print("Enter the vehicle speed in miles-per-hour: ");
-        int speed = keyboard.nextInt();
+        double speed = keyboard.nextDouble();
 
         System.out.print("Enter the time traveled by the vehicle: ");
-        int time = keyboard.nextInt();
+        double time = keyboard.nextDouble();
 
         //calling distance
         double getDistance = distance(speed, time);
