@@ -18,4 +18,7 @@ The method should return the profit (or loss) from the sale of stock.
 package Methods.Exercise;
 
 public class StockProfit {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
