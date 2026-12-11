@@ -17,7 +17,11 @@ The method should return the profit (or loss) from the sale of stock.
 
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class StockProfit {
+    private static final Scanner keyboard = new Scanner(System.in);
+
     public static void main(String[] args){
         //calling methods
     }
