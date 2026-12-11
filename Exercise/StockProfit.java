@@ -24,5 +24,13 @@ public class StockProfit {
 
     public static void main(String[] args){
         //calling methods
+        //asking for number of shares
+        int numberOfShares = getNumberOfShares();
+    }
+
+    /**Necessary data for asking shares*/
+    public static int getNumberOfShares(){
+        System.out.print("Enter the number of shares: ");
+        return keyboard.nextInt();
     }
 }
