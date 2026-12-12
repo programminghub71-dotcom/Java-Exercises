@@ -26,11 +26,20 @@ public class StockProfit {
         //calling methods
         //asking for number of shares
         int numberOfShares = getNumberOfShares();
+
+        //asking for purchase price per share
+        double purchasePricePerShare = getPurchasePricePerShare();
     }
 
     /**Necessary data for asking shares*/
     public static int getNumberOfShares(){
         System.out.print("Enter the number of shares: ");
         return keyboard.nextInt();
+    }
+
+    /**Necessary data for purchase price per share.*/
+    public static double getPurchasePricePerShare(){
+        System.out.print("Enter the purchase price per share: ");
+        return keyboard.nextDouble();
     }
 }
