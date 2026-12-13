@@ -43,6 +43,15 @@ public class StockProfit {
         double profit = calcStockProfit(numberOfShares,
                 purchasePricePerShare, purchaseCommissionPaid,
                 salePricePerShare, saleCommissionPaid);
+
+        // profit or loss conditions
+        if (profit > 0){
+            System.out.printf("Stock sale yields profit: %.2f%n", profit);
+        } else if (profit < 0) {
+            System.out.printf("Stock sale yields loss: %.2f%n", profit);
+        }else {
+            System.out.println("Stock sale breaks even.");
+        }
     }
 
     /**Necessary data for asking shares*/
