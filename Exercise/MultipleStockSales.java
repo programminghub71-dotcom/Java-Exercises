@@ -1,0 +1,13 @@
+/*11. Multiple Stock Sales
+Use the method that you wrote for Programming Challenge 10
+(Stock Profit) in a program that calculates the total profit
+or loss from the sale of multiple stocks. The program should
+ask the user for the number of stock sales, and
+the necessary data for each stock sale. It
+should accumulate the profit or loss for each stock sale
+and then display the total.
+*/
+package Methods.Exercise;
+
+public class MultipleStockSales {
+}
