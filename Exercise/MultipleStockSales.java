@@ -10,4 +10,7 @@ and then display the total.
 package Methods.Exercise;
 
 public class MultipleStockSales {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
