@@ -61,7 +61,7 @@ public class StockProfit {
     /**Necessary data for selling price per share*/
     public static double getSellingPricePerShare(){
         System.out.print("Enter the selling price per share: ");
-        return keyboard.nextByte();
+        return keyboard.nextDouble();
     }
 
     /**Necessary data for sale commission paid.*/
