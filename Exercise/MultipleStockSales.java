@@ -15,6 +15,9 @@ public class MultipleStockSales {
     public static void main(String[] args){
         //calling methods
         int numberOfStockSales = getNumberOfStockSales();
+
+        //initializing total profit or loss
+        double totalProfitOrLoss = 0;
     }
 
     /**Necessary data for number of sales*/
