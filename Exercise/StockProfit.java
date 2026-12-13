@@ -32,6 +32,9 @@ public class StockProfit {
 
         //asking for commission paid on purchase
         double purchaseCommissionPaid = getPurchaseCommissionPaid();
+
+        //asking for sale price per share
+        double salePricePerShare = getSellingPricePerShare();
     }
 
     /**Necessary data for asking shares*/
@@ -50,5 +53,11 @@ public class StockProfit {
     public static double getPurchaseCommissionPaid(){
         System.out.print("Enter the purchase commission paid: ");
         return keyboard.nextDouble();
+    }
+
+    /**Necessary data for selling price per share*/
+    public static double getSellingPricePerShare(){
+        System.out.print("Enter the selling price per share: ");
+        return keyboard.nextByte();
     }
 }
