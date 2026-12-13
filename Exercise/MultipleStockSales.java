@@ -9,8 +9,19 @@ and then display the total.
 */
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class MultipleStockSales {
     public static void main(String[] args){
         //calling methods
+        int numberOfStockSales = getNumberOfStockSales();
+    }
+
+    /**Necessary data for number of sales*/
+    public static int getNumberOfStockSales(){
+        Scanner keyboard = new Scanner(System.in);
+
+        System.out.println("Enter the number of stock sales: ");
+        return keyboard.nextInt();
     }
 }
