@@ -38,6 +38,11 @@ public class StockProfit {
 
         //asking for sale commission paid
         double saleCommissionPaid = getSaleCommissionPaid();
+
+        //displaying profit or loss in the program
+        calcStockProfit(numberOfShares,
+                purchasePricePerShare, purchaseCommissionPaid,
+                salePricePerShare, saleCommissionPaid);
     }
 
     /**Necessary data for asking shares*/
@@ -68,5 +73,34 @@ public class StockProfit {
     public static double getSaleCommissionPaid(){
         System.out.print("Enter the sale commission paid: ");
         return keyboard.nextDouble();
+    }
+
+    /**Necessary data for calculating the profit for the stock.
+     *The calcStockProfit accept five argument and calculate
+     *the sale of the stock.
+     *@param numberOfShares number of shares.
+     *@param purchasePricePerShare price per share for purchases.
+     *@param purchaseCommissionPaid commission paid on purchases.
+     *@param salePricePerShare price per share for sales.
+     *@param saleCommissionPaid commission paid on sales.
+     *@return profit or loss from stock sale.*/
+    public static void calcStockProfit(int numberOfShares,
+                                         double purchasePricePerShare,
+                                         double purchaseCommissionPaid,
+                                         double salePricePerShare,
+                                         double saleCommissionPaid){
+
+        //profit calculation ->
+        //Profit = ((NS * SP) - SC) - ((NS * PP) + PC)
+        double profit = ((numberOfShares * salePricePerShare) -
+                saleCommissionPaid) - ((numberOfShares * purchasePricePerShare)
+                + purchaseCommissionPaid);
+
+        //returning profit or loss based on the positive
+        //or negative value of the stock sale.
+        System.out.println(profit);
+        System.out.println(profit > 0 ?
+                "Stock sale yields profit" :
+                "Stock sale yields loss");
     }
 }
