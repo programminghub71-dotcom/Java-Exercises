@@ -48,7 +48,7 @@ public class MultipleStockSales {
     public static int getNumberOfStockSales(){
         Scanner keyboard = new Scanner(System.in);
 
-        System.out.println("Enter the number of stock sales: ");
+        System.out.print("Enter the number of stock sales: ");
         return keyboard.nextInt();
     }
 }
