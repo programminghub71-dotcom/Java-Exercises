@@ -18,6 +18,30 @@ public class MultipleStockSales {
 
         //initializing total profit or loss
         double totalProfitOrLoss = 0;
+
+        //iterating on number of stock sales
+        for (int count = 1; count <= numberOfStockSales; count++){
+
+            //collecting the five required stock inputs
+            int numberOfShares = StockProfit.getNumberOfShares();
+            double purchasePricePerShare = StockProfit.getPurchasePricePerShare();
+            double purchaseCommissionPaid = StockProfit.getPurchaseCommissionPaid();
+            double salePricePerShare = StockProfit.getSellingPricePerShare();
+            double saleCommissionPaid = StockProfit.getSaleCommissionPaid();
+
+            //profit calculation
+            double individualProfitOrLoss =
+                    StockProfit.calcStockProfit(numberOfShares,
+                    purchasePricePerShare, purchaseCommissionPaid,
+                    salePricePerShare, saleCommissionPaid);
+
+            //add to the accumulator
+            totalProfitOrLoss += individualProfitOrLoss;
+        }
+
+        //display results
+        System.out.printf("The total profit or loss from " +
+                "the multiple stock sales are %.2f%n", totalProfitOrLoss);
     }
 
     /**Necessary data for number of sales*/
