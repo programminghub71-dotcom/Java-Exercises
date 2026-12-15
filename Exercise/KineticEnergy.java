@@ -21,6 +21,12 @@ public class KineticEnergy {
     private static final Scanner keyboard = new Scanner(System.in);
     public static void main(String[] args){
         //calling methods
+        System.out.print("Enter the object mass in (kilogram): ");
+        double mass = keyboard.nextDouble();
+
+        System.out.print("Enter the object velocity in " +
+                "(meter per seconds): ");
+        double velocity = keyboard.nextDouble();
     }
 
     /**The kineticEnergy method accept an object mass
