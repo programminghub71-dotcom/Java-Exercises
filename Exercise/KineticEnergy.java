@@ -14,7 +14,11 @@ program that asks the user to enter values for mass and velocity.
 */
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class KineticEnergy {
+
+    private static final Scanner keyboard = new Scanner(System.in);
     public static void main(String[] args){
         //calling methods
     }
