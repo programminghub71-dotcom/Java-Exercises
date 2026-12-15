@@ -15,4 +15,7 @@ program that asks the user to enter values for mass and velocity.
 package Methods.Exercise;
 
 public class KineticEnergy {
+    public static void main(String[] args){
+        //calling methods
+    }
 }
