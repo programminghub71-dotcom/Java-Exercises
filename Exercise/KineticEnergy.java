@@ -18,4 +18,15 @@ public class KineticEnergy {
     public static void main(String[] args){
         //calling methods
     }
+
+    /**The kineticEnergy method accept an object mass
+     *and velocity as argument and return the amount
+     *of kinetic energy that the object has.
+     *@param mass mass in kilograms.
+     *@param velocity velocity in meter per seconds.
+     *@return kinetic energy*/
+    public static double kineticEnergy(double mass,
+                                       double velocity){
+        return 0.5 * mass * Math.pow(velocity, 2);
+    }
 }
