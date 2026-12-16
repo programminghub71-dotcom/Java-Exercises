@@ -27,6 +27,10 @@ public class KineticEnergy {
         System.out.print("Enter the object velocity in " +
                 "(meter per seconds): ");
         double velocity = keyboard.nextDouble();
+
+        double movingObjectKineticEnergy = kineticEnergy(mass, velocity);
+        System.out.printf("The kinetic energy of the moving object is " +
+                "%.2f joules(J)%n", movingObjectKineticEnergy);
     }
 
     /**The kineticEnergy method accept an object mass
