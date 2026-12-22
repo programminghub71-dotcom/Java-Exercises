@@ -23,9 +23,26 @@ experiment with different values for the formula’s terms.
 */
 package Methods.Exercise;
 
+import java.util.Scanner;
+
 public class PresentValue {
     public static void main(String[] args){
+        //getting the scanner class object for user input
+        Scanner keyboard = new Scanner(System.in);
 
+        //asking for future value, interest rate
+        //and number of years
+        System.out.print("How much do you want to deposit today? ");
+        double futureValue = keyboard.nextDouble();
+
+        System.out.print("Enter the annual interest rate " +
+                "on the future value deposited: ");
+        double annualInterestRate = keyboard.nextDouble();
+
+        System.out.print("Enter the number of years " +
+                "you plan to make the money sit in the" +
+                " account: ");
+        int numberOfYears = keyboard.nextInt();
     }
 
     /**The presentValue method future value,
