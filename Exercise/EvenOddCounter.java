@@ -21,9 +21,15 @@ that were generated, and the number of odd numbers.
 
 package Methods.Exercise;
 
+import java.util.Random;
+
 public class EvenOddCounter {
     public static void main(String[] args){
-        //calling methods
+        //creating a random object
+        Random randomNumbers = new Random();
+
+        //storing random numbers in a variable
+        int numbers = randomNumbers.nextInt(100) + 1;
     }
 
     /**The isEven method accepts an integer argument
