@@ -25,4 +25,12 @@ public class EvenOddCounter {
     public static void main(String[] args){
         //calling methods
     }
+
+    /**The isEven method accepts an integer argument
+     *and return true if an argument is even or false
+     *otherwise.
+     *@param  num integer value*/
+    public static boolean isEven(int num){
+        return num % 2 == 0;
+    }
 }
