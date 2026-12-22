@@ -32,11 +32,12 @@ public class PresentValue {
 
         //asking for future value, interest rate
         //and number of years
-        System.out.print("How much do you want to deposit today? ");
+        System.out.print("How much money do you want in the " +
+                "account in the future?");
         double futureValue = keyboard.nextDouble();
 
         System.out.print("Enter the annual interest rate " +
-                "on the future value deposited: ");
+                "(e.g., 0.12 for 12%): ");
         double annualInterestRate = keyboard.nextDouble();
 
         System.out.print("Enter the number of years " +
