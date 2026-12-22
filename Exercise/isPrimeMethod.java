@@ -17,6 +17,28 @@ package Methods.Exercise;
 
 public class isPrimeMethod {
     public static void main(String[] args){
+        //calling other methods
+        boolean primeNumbers = isPrime(-4);
+        System.out.println(primeNumbers);
+    }
 
+    /**
+     * The isPrime method takes an integer value as
+     * argument and returns true if the argument is
+     * a prime number or false otherwise.
+     * @param num integer value.
+     */
+    public static boolean isPrime(int num){
+        //decision for 0, 1 and negative numbers
+        //not being a prime number
+        if (num <= 1) return false;
+
+        //testing for multiple possible divisors
+        for (int factor = 2; factor < num; factor++)
+            //checking whether a number is evenly divisible
+            if (num % factor == 0)
+                return false;
+
+        return true;
     }
 }
