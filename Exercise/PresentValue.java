@@ -5,7 +5,7 @@ for the next 10 years. At the end of 10 years, you would like
 to have $10,000 in the account. How much do you need to deposit
 today to make that happen? You can use the following formula,
 which is known as the present value formula,to find out:
-P = F / (1 1 r)n
+P = F / (1 + r)n
 The terms in the formula are as follows:
 P is the present value, or the amount that
 you need to deposit today.
@@ -26,5 +26,21 @@ package Methods.Exercise;
 public class PresentValue {
     public static void main(String[] args){
 
+    }
+
+    /**The presentValue method future value,
+     *annual interest rate and number of years as
+     *argument and return the present value needed
+     *to deposit in a savings account.
+     * formula: P = F / (1 + r)n
+     *@param futureValue future value in account
+     *@param annualInterestRate interest rate per year
+     *@param numberOfYears time to for money to compound
+     *@return present value*/
+    public static double presentValue(double futureValue,
+                                      double annualInterestRate,
+                                      int numberOfYears){
+        return futureValue /
+                Math.pow((1 + annualInterestRate), numberOfYears);
     }
 }
