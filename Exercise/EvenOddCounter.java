@@ -28,11 +28,26 @@ public class EvenOddCounter {
         //creating a random object
         Random randomNumbers = new Random();
 
-        //storing random numbers in a variable
-        int numbers = randomNumbers.nextInt(100) + 1;
-
         //declaring even or odd variables
         int evenCount = 0, oddCount = 0;
+
+        //loop condition
+        for (int count = 1; count <= 100; count++){
+            //generating and storing random numbers in
+            //a variable
+            int numbers = randomNumbers.nextInt(100) + 1;
+
+            if (isEven(numbers))
+                evenCount += 1;
+            else
+                oddCount += 1;
+        }
+
+        //displaying the even or odd numbers
+        System.out.println("The even numbers generated are " +
+                evenCount);
+        System.out.println("The odd numbers generated are " +
+                oddCount);
     }
 
     /**The isEven method accepts an integer argument
