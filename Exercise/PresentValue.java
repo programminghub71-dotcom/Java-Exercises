@@ -43,6 +43,11 @@ public class PresentValue {
                 "you plan to make the money sit in the" +
                 " account: ");
         int numberOfYears = keyboard.nextInt();
+
+        double savingsAmountNeeded = presentValue(futureValue,
+                annualInterestRate, numberOfYears);
+        System.out.printf("The present value is $%,.2f",
+                savingsAmountNeeded);
     }
 
     /**The presentValue method future value,
