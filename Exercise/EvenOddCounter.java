@@ -30,6 +30,9 @@ public class EvenOddCounter {
 
         //storing random numbers in a variable
         int numbers = randomNumbers.nextInt(100) + 1;
+
+        //declaring even or odd variables
+        int evenCount = 0, oddCount = 0;
     }
 
     /**The isEven method accepts an integer argument
